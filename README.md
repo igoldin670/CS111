@@ -44,6 +44,7 @@ File and folder names correspond to specific assignments, labs, or topics covere
 2. Compile Java files using:
    ```bash
    javac FileName.java
+   ```
 
 
 Academic Integrity
